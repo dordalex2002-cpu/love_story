@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Для тебя 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <main class="card">
+    <div class="heart" aria-hidden="true">
+      <span class="heart__pulse"></span>
+    </div>
+
+    <h1 class="title">У меня к тебе кое-что есть…</h1>
+    <p class="subtitle">Нажми на сердечко, чтобы узнать 👇</p>
+
+    <button class="btn" id="loveBtn" type="button">
+      <span>Ты мне нравишься</span>
+    </button>
+
+    <p class="reveal" id="revealText" aria-live="polite">
+      Серьёзно. Очень. 💖
+    </p>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
