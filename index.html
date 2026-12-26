@@ -1,31 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Для тебя 💌</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c131d">
+  <meta name="description" content="Небольшое и искреннее приглашение на кофе.">
+  <title>Небольшое приглашение</title>
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
-  <canvas id="confetti"></canvas>
+  <main class="page">
+    <article class="invite-card" aria-labelledby="invite-title">
+      <div class="card-topline">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          небольшое приглашение
+        </p>
+        <span class="top-sparkle" aria-hidden="true">✦</span>
+      </div>
 
-  <main class="card">
-    <div class="heart" aria-hidden="true">
-      <span class="heart__pulse"></span>
-    </div>
+      <div class="heart-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" focusable="false">
+          <path d="M24 41s-2.5-1.8-5.4-4.2C11.9 31.3 6 25.3 6 18.5 6 12.7 10.5 8 16.5 8c3.3 0 6 1.7 7.5 4.2C25.5 9.7 28.2 8 31.5 8 37.5 8 42 12.7 42 18.5c0 6.8-5.9 12.8-12.6 18.3C26.5 39.2 24 41 24 41Z" />
+        </svg>
+      </div>
 
-    <h1 class="title">У меня к тебе кое-что есть…</h1>
-    <p class="subtitle">Нажми на сердечко, чтобы узнать 👇</p>
+      <p class="hello">Привет!</p>
 
-    <button class="btn" id="loveBtn" type="button">
-      <span>Ты мне не безразлична</span>
-    </button>
+      <h1 id="invite-title">
+        Я, кажется,<br>
+        забыл все слова.
+      </h1>
 
-    <p class="reveal" id="revealText" aria-live="polite">
-      Серьёзно. Очень. 💖
-    </p>
+      <p class="message">
+        Хотел придумать эффектный подкат, но рядом с тобой все заготовки
+        куда-то исчезли. Скажу честно: ты мне очень понравилась.
+      </p>
+
+      <div class="divider" aria-hidden="true">
+        <span>✦</span>
+      </div>
+
+      <p class="question">Может, сходим на кофе?</p>
+      <p class="coffee-caption">Кофе — с меня, день и место выберем вместе.</p>
+      <p class="gentle-note">Любой ответ — окей. Никакого давления.</p>
+
+      <div class="actions" id="actions">
+        <button class="button button--primary" id="yes-button" type="button">
+          Давай!
+          <span aria-hidden="true">☕</span>
+        </button>
+
+        <button class="button button--secondary" id="no-button" type="button">
+          Спасибо, но нет
+        </button>
+      </div>
+
+      <div class="answer answer--yes" id="yes-answer" hidden aria-live="polite">
+        <h2 tabindex="-1">Ура, договорились! ☕</h2>
+        <p>
+          Напиши мне в том же чате, где увидела эту ссылку, —
+          выберем день и уютное место.
+        </p>
+        <a class="contact-link" id="contact-link" hidden>
+          Написать мне <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="answer answer--no" id="no-answer" hidden aria-live="polite">
+        <h2 tabindex="-1">Всё хорошо 💛</h2>
+        <p>Спасибо, что прочитала. Никакого давления — хорошего тебе дня!</p>
+      </div>
+
+      <p class="signature">— <span>[Твоё имя]</span></p>
+    </article>
+
+    <p class="page-note">без хитростей · просто честное приглашение</p>
   </main>
-
-  <script src="scripts.js"></script>
 </body>
 </html>
